@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Sade kopru siluet: yol + iki pilon + asma kablo -->
+    <path
+        android:fillColor="#FF6A00"
+        android:pathData="M24,62 L84,62 L84,67 L24,67 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,38 L42,38 L42,67 L38,67 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M66,38 L70,38 L70,67 L66,67 Z" />
+    <path
+        android:strokeColor="#FF6A00"
+        android:strokeWidth="2.2"
+        android:pathData="M22,62 Q40,36 40,38 Q54,58 68,38 Q68,36 86,62" />
+</vector>

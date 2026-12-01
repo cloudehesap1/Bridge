@@ -1,0 +1,17 @@
+*.iml
+.gradle/
+build/
+local.properties
+.idea/
+.cxx/
+.externalNativeBuild/
+captures/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# CI'da matc ile uretilir
+app/src/main/assets/materials/
+filament/
+filament.tgz
