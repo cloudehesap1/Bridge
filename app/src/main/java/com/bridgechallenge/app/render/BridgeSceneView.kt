@@ -291,7 +291,7 @@ class BridgeSceneView(context: Context) : SurfaceView(context) {
 
     private fun updateCamera() {
         orbit.eye(eye)
-        camera.setLookAt(
+        camera.lookAt(
             eye[0].toDouble(), eye[1].toDouble(), eye[2].toDouble(),
             orbit.targetX.toDouble(), orbit.targetY.toDouble(), orbit.targetZ.toDouble(),
             0.0, 1.0, 0.0,
@@ -338,7 +338,7 @@ class BridgeSceneView(context: Context) : SurfaceView(context) {
         uiHelper.detach()
 
         for (e in entities) {
-            scene.removeEntity(e)
+            scene.remove(e)
             engine.destroyEntity(e)
             EntityManager.get().destroy(e)
         }
