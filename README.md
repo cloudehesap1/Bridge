@@ -7,7 +7,7 @@ Eğlence ve görselleştirme amaçlıdır; sertifikalı mühendislik analiz yaz�
 
 | Aşama | Durum |
 |---|---|
-| 1. Proje iskeleti + Filament | Kod yazıldı. Derleme/test sonucu için **Actions** sekmesine bakın. Gerçek cihazda test **edilmedi**. |
+| 1. Proje iskeleti + Filament | GitHub Actions'ta derlendi, birim testleri geçti, debug APK üretildi (≈13 MB). Gerçek cihazda (POCO X6 Pro) test **edilmedi**; ekran görüntüsü/FPS doğrulanmadı. |
 | 2–8 | Henüz başlanmadı |
 
 Aşama 1 içeriği: Filament motoru, PBR malzeme (matc ile derlenir), güneş + gölge, FXAA/AO/bloom,
