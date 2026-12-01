@@ -10,7 +10,7 @@ val filamentVersion: String = providers.gradleProperty("filamentVersion").get()
 
 android {
     namespace = "com.bridgechallenge.app"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.bridgechallenge.app"
